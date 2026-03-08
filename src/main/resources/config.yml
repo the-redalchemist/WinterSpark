@@ -1,0 +1,25 @@
+sparkleCost: 1
+sparkleBlockConsume: "GLOWSTONE_DUST"
+sparkleBlocks:
+  - "white_wool"
+  - "orange_wool"
+  - "magenta_wool"
+  - "light_blue_wool"
+  - "yellow_wool"
+  - "lime_wool"
+  - "pink_wool"
+  - "gray_wool"
+  - "light_gray_wool"
+  - "cyan_wool"
+
+
+ShulkerTradingSettings:
+  shulkerTradeItemIngredient1: "ENDER_CHEST"
+  shulkerTradeItemIngredient2: ""
+  shulkerTradeIngredient1Cost: 1
+  shulkerTradeIngredient2Cost: 1
+  shulkerTradeItemResult: "SHULKER_SHELL"
+  shulkerTradeResultAmount: 3
+  shulkerTradeMaxTrades: 5
+  #this is the last day when the trade is available after this date the trade will be removed (Format: dd.mm.yyyy)
+  shulkerTradeLastDay: "25.10.2024"

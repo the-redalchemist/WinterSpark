@@ -1,0 +1,12 @@
+name: WinterSpark
+version: ${project.version}
+main: ch.wyss.winterSpark.WinterSpark
+api-version: '1.21'
+authors: [ Julien Wyss ]
+description: A plugin to add some sparkle to your blocks
+
+commands:
+  winterspark:
+    description: 'Sparkle a block'
+    aliases: [ws]
+    usage: '/spark'
